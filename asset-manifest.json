@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/loanMony/static/css/main.10cba38c.css",
+    "main.js": "/loanMony/static/js/main.62d644c1.js",
+    "static/js/453.e138aa1e.chunk.js": "/loanMony/static/js/453.e138aa1e.chunk.js",
+    "static/media/money.jpg": "/loanMony/static/media/money.09fbc12f7935e83a4226.jpg",
+    "index.html": "/loanMony/index.html",
+    "main.10cba38c.css.map": "/loanMony/static/css/main.10cba38c.css.map",
+    "main.62d644c1.js.map": "/loanMony/static/js/main.62d644c1.js.map",
+    "453.e138aa1e.chunk.js.map": "/loanMony/static/js/453.e138aa1e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.10cba38c.css",
+    "static/js/main.62d644c1.js"
+  ]
+}
